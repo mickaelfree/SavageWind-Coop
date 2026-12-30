@@ -1,0 +1,2 @@
+# Preserve the original CSV bytes so it matches the copy in the ZIP archive.
+Mesures-Savage-Wind.csv -text whitespace=cr-at-eol
